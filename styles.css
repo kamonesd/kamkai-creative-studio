@@ -182,3 +182,31 @@ img{max-width:100%}
  .work-art{aspect-ratio:16/10}
  .art-gallery img,.visual-grid img{aspect-ratio:4/3;height:auto}
 }
+
+
+/* Header and hero hierarchy refinement */
+@media(min-width:761px){
+  .site-header{justify-content:flex-start}
+  .main-nav{margin-left:30px;gap:19px}
+  .header-cta{margin-left:auto}
+}
+.hero-brand-lockup{
+  display:flex;align-items:center;justify-content:center;gap:13px;
+  width:max-content;max-width:100%;margin:0 auto 27px;
+  filter:drop-shadow(0 3px 18px #000b);
+}
+.hero-brand-lockup img{
+  display:block;width:76px;height:76px;object-fit:contain;
+  filter:drop-shadow(0 0 14px #d1a34c55);
+}
+.hero-brand-lockup span{display:flex;flex-direction:column;text-align:left;line-height:1.25}
+.hero-brand-lockup strong{font:600 20px Cinzel,serif;letter-spacing:3px;color:#f2e9d8}
+.hero-brand-lockup small{font-size:10px;letter-spacing:3.2px;color:#d4b477}
+.hero-copy .eyebrow{margin-top:0;margin-bottom:0}
+@media(max-width:760px){
+  .main-nav{margin-left:0}
+  .hero-brand-lockup{margin-bottom:20px}
+  .hero-brand-lockup img{width:62px;height:62px}
+  .hero-brand-lockup strong{font-size:17px}
+  .hero-brand-lockup small{font-size:8px;letter-spacing:2.5px}
+}
