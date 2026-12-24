@@ -2,7 +2,7 @@ const projects = [
 ["Warriors of the Night","Story World","A fantasy world of guardians, kingdoms and characters.","art-blue","assets/Moonlit Knight Over a Gothic Kingdom.png"],
 ["Chronicles of the Baker’s Son","Story World","An ongoing fantasy saga with an expanding cast and mythology.","art-violet","assets/BAKERS SON v2.jpg"],
 ["Original Music & Songwriting","Music","Original songs, lyrics and musical ideas from the studio.","art-red","assets/breaking dragon.png"],
-["The Five Kingdoms Atlas","AI Art & Design","A visual map from the Baker’s Son story world.","art-gold","assets/five-kingdoms-atlas.png"],
+["AI Art Design","AI Art & Design","Original AI-assisted artwork and visual design from the studio.","art-gold","assets/Glassfigureine.webp"],
 ["Kam K.AI Studio Identity","AI Art & Design","The dragon emblem and visual identity of the creative studio.","art-gold","assets/dragon opacity60.webp"],
 ["Character & Cinematic Art","AI Art & Design","Original character imagery and cinematic visual experiments.","art-violet","assets/female-warrior-portrait.webp"],
 ["The Knight’s Spirit","AI Art & Design","A knight-themed visual from the studio’s fantasy artwork collection.","art-blue","assets/knights-spirit-sunset.png"],
