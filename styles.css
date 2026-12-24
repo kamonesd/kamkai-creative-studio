@@ -270,16 +270,17 @@ img{max-width:100%}
   display:none !important;
 }
 
-/* Keep archive artwork windows consistent across every card */
+/* Match every archive artwork panel to the same fixed frame */
 #selected-grid .work-art,
 #archive-grid .work-art{
   position:relative;
+  display:block;
   width:100%;
-  height:auto;
-  min-height:0;
-  aspect-ratio:16 / 9;
+  height:190px;
+  min-height:190px;
+  aspect-ratio:auto;
   overflow:hidden;
-  background:transparent;
+  background:#080a0e;
 }
 #selected-grid .work-art img,
 #archive-grid .work-art img{
@@ -290,7 +291,7 @@ img{max-width:100%}
   height:100%;
   object-fit:contain;
   object-position:center;
-  background:transparent;
+  background:#080a0e;
 }
 
 
