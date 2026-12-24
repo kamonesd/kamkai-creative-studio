@@ -235,4 +235,4 @@ img{max-width:100%}
 
 /* Blend the dragon/KK artwork into the hero so its black canvas disappears */
 .hero-brand-lockup{background:transparent!important;box-shadow:none!important}
-.hero-brand-lockup img{background:transparent!important;mix-blend-mode:screen;display:block}
+.hero-brand-lockup img{background:transparent!important;display:block}
