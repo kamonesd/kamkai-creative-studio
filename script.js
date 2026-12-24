@@ -3,7 +3,7 @@ const projects = [
 ["Chronicles of the Baker’s Son","Story World","An ongoing fantasy saga with an expanding cast and mythology.","art-violet","assets/bakers son draggon.png"],
 ["Original Music & Songwriting","Music","Original songs, lyrics and musical ideas from the studio.","art-red","assets/knights-spirit-sunset.png"],
 ["The Five Kingdoms Atlas","AI Art & Design","A visual map from the Baker’s Son story world.","art-gold","assets/five-kingdoms-atlas.png"],
-["Kam K.AI Studio Identity","AI Art & Design","The dragon emblem and visual identity of the creative studio.","art-gold","assets/brand dragon clear back.webp"],
+["Kam K.AI Studio Identity","AI Art & Design","The dragon emblem and visual identity of the creative studio.","art-gold","assets/dragon opacity60.webp"],
 ["Character & Cinematic Art","AI Art & Design","Original character imagery and cinematic visual experiments.","art-violet","assets/female-warrior-portrait.webp"],
 ["The Knight’s Spirit","AI Art & Design","A knight-themed visual from the studio’s fantasy artwork collection.","art-blue","assets/knights-spirit-sunset.png"],
 ["Creative Experiments","Creative Project","A space for visual ideas, playful concepts and works in progress.","art-red","assets/midair-ice-cream-mishap.png"]
