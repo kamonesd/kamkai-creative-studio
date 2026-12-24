@@ -236,3 +236,25 @@ img{max-width:100%}
 /* Blend the dragon/KK artwork into the hero so its black canvas disappears */
 .hero-brand-lockup{background:transparent!important;box-shadow:none!important}
 .hero-brand-lockup img{background:transparent!important;display:block}
+
+/* Archive artwork: show each complete image without cropping */
+#selected-grid .work-art,
+#archive-grid .work-art{
+  aspect-ratio:16/9;
+  height:auto;
+  min-height:0;
+  background:#080a0e;
+}
+#selected-grid .work-art img,
+#archive-grid .work-art img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+  transform:none;
+  background:#080a0e;
+}
+#selected-grid .work-card:hover .work-art img,
+#archive-grid .work-card:hover .work-art img{
+  transform:none;
+}
