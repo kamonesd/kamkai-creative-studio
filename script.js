@@ -1,17 +1,12 @@
 const projects = [
-["Bakerson","Story World","A knight keeps his vigil beneath a moon that never sets.","art-blue","assets/bakerson-moonlit-knight.png"],
-["Lilitt Bakerson","Story World","The pendant she gave him is the only light left in the kingdom.","art-violet","assets/female-warrior-portrait.webp"],
-["Warriors of the Night","Story World","The Night Guard defends a city that does not know it is under siege.","art-blue","assets/warriors-night-background.webp"],
-["Kids of the Kingdoms","Story World","The same kingdom, seen from three feet off the ground.","art-blue","assets/five-kingdoms-atlas.png"],
-["The Mini Doughminators","Story World","A gingerbread army marches on a kingdom made of dessert.","art-red",""],
-["Convo Sesh","Creative Project","A conversation with the version of yourself that stayed in the room.","art-violet",""],
-["What To Eat","Creative Project","Angel on one shoulder. Demon on the other. Both want tacos.","art-red","assets/midair-ice-cream-mishap.png"],
-["The Kai Sigil","AI Art & Design","The studio mark: a gold dragon guarding the KK letters.","art-gold","assets/studio-dragon-logo.webp"],
-["Embers of the Ninth Sky","Music","A five-track descent into the burning heavens.","art-red","assets/knights-spirit-sunset.png"],
-["The Dragon's Ledger","Story World","Every debt in the realm is written in scale and gold.","art-gold","assets/dragon-breaks-water.webp"],
-["Seraphine Vex","AI Art & Design","Character design for the Ninth Sky antagonist.","art-violet","assets/female-warrior-wide.webp"],
-["Chrome Requiem","Music","A single about the machine that learned to grieve.","art-blue","assets/glass-figure.webp"],
-["Citadel of Ash","Story World","The fall of the Ninth Sky, told in three movements.","art-red","assets/castle-in-the-sky.webp"]
+["Warriors of the Night","Story World","A fantasy world of guardians, kingdoms and characters.","art-blue","assets/warriors-night-background.webp"],
+["Chronicles of the Baker’s Son","Story World","An ongoing fantasy saga with an expanding cast and mythology.","art-violet","assets/bakerson-moonlit-knight.png"],
+["Original Music & Songwriting","Music","Original songs, lyrics and musical ideas from the studio.","art-red","assets/knights-spirit-sunset.png"],
+["The Five Kingdoms Atlas","AI Art & Design","A visual map from the Baker’s Son story world.","art-gold","assets/five-kingdoms-atlas.png"],
+["Kam K.AI Studio Identity","AI Art & Design","The dragon emblem and visual identity of the creative studio.","art-gold","assets/studio-dragon-logo.webp"],
+["Character & Cinematic Art","AI Art & Design","Original character imagery and cinematic visual experiments.","art-violet","assets/female-warrior-portrait.webp"],
+["The Knight’s Spirit","AI Art & Design","A knight-themed visual from the studio’s fantasy artwork collection.","art-blue","assets/knights-spirit-sunset.png"],
+["Creative Experiments","Creative Project","A space for visual ideas, playful concepts and works in progress.","art-red","assets/midair-ice-cream-mishap.png"]
 ];
 const card = p => `<article class="work-card"><div class="work-art ${p[3]||''}">${p[4] ? `<img src="${p[4]}" alt="${p[0]} artwork" loading="lazy">` : `<span class="art-placeholder">K<span>✦</span>K</span>`}</div><div class="work-meta"><small>${p[1]}</small><h3>${p[0]}</h3><p>${p[2]}</p></div></article>`;
 document.querySelector("#selected-grid").innerHTML = projects.slice(0,6).map(card).join("");
@@ -28,13 +23,33 @@ search.addEventListener("input",()=>{shown=projects.length;render()});
 more.addEventListener("click",()=>{shown+=6;render()});render();
 const toggle=document.querySelector(".menu-toggle"), nav=document.querySelector(".main-nav");
 toggle.addEventListener("click",()=>{nav.classList.toggle("open");toggle.setAttribute("aria-expanded",nav.classList.contains("open"))});
-nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
-document.querySelector("#brief-form").addEventListener("submit",e=>{
- e.preventDefault();const d=new FormData(e.target);
- const subject=encodeURIComponent("Kam K.AI Creative Studio project brief — "+d.get("type"));
- const body=encodeURIComponent(`Name: ${d.get("name")}\nEmail: ${d.get("email")}\nProject: ${d.get("type")}\nTimeline: ${d.get("timeline")}\nBudget: ${d.get("budget")}\n\nBrief:\n${d.get("brief")}`);
- document.querySelector("#form-note").textContent="Your email application should open with the brief filled in. No message has been sent yet.";
- window.location.href=`mailto:?subject=${subject}&body=${body}`;
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-label","Open navigation")}));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){nav.classList.remove("open");toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-label","Open navigation")}});
+toggle.addEventListener("click",()=>toggle.setAttribute("aria-label",nav.classList.contains("open")?"Close navigation":"Open navigation"));
+document.querySelector("#brief-form").addEventListener("submit",async e=>{
+ e.preventDefault();
+ const d=new FormData(e.target);
+ const brief=[
+   "KAM K.AI CREATIVE STUDIO — PROJECT IDEA",
+   "",
+   "Name: "+d.get("name"),
+   "Email: "+d.get("email"),
+   "Direction: "+d.get("type"),
+   "",
+   "Idea:",
+   d.get("brief")||""
+ ].join("\n");
+ const note=document.querySelector("#form-note");
+ try{
+   await navigator.clipboard.writeText(brief);
+   note.textContent="Your brief has been copied. You can now paste it into a message. Nothing has been sent.";
+ }catch(err){
+   const area=document.createElement("textarea");
+   area.value=brief;area.setAttribute("readonly","");area.style.position="fixed";area.style.opacity="0";
+   document.body.appendChild(area);area.select();
+   const copied=document.execCommand("copy");area.remove();
+   note.textContent=copied?"Your brief has been copied. You can now paste it into a message. Nothing has been sent.":"Copy was blocked by the browser. Please select and copy your brief manually.";
+ }
 });
 document.querySelector("#login-button").addEventListener("click",()=>document.querySelector("#login-note").textContent="Secure authentication has not been connected yet. This is a visual prototype, not a working account sign-in.");
 document.querySelector("#google-login").addEventListener("click",()=>document.querySelector("#login-note").textContent="Google sign-in will be connected during the secure authentication setup.");
