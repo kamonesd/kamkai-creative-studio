@@ -269,3 +269,24 @@ img{max-width:100%}
   content:none !important;
   display:none !important;
 }
+
+/* Let archive artwork define its own height so no black letterbox panels remain */
+#selected-grid .work-art,
+#archive-grid .work-art{
+  height:auto;
+  min-height:0;
+  aspect-ratio:auto;
+  background:transparent;
+}
+#selected-grid .work-art img,
+#archive-grid .work-art img{
+  position:static;
+  inset:auto;
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:auto;
+  object-fit:initial;
+  object-position:center;
+  background:transparent;
+}
