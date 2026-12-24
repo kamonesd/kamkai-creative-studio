@@ -323,10 +323,9 @@ img{max-width:100%}
 }
 
 
-/* Section 05 collaboration artwork panels */
+/* Section 05 — identical artwork frame dimensions across all three cards */
 .engagement-grid .engagement-card{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;overflow:hidden}
-.engagement-grid .engagement-art{display:block;width:100%;height:220px;object-fit:cover;object-position:center;margin:0 0 22px}
-.engagement-grid .engagement-atlas .engagement-art{height:auto;max-height:none;object-fit:contain;background:transparent}
+.engagement-grid .engagement-art{display:block;width:100%;height:220px;min-height:220px;flex:0 0 220px;object-fit:contain;object-position:center;margin:0 0 22px;background:#080a0e}
 .engagement-grid .engagement-card>span,.engagement-grid .engagement-card h3,.engagement-grid .engagement-card p,.engagement-grid .engagement-card ul{width:100%;text-align:center}
 .engagement-grid .engagement-card ul{list-style-position:inside;padding:0}
-@media(max-width:700px){.engagement-grid .engagement-art{height:190px}}
+@media(max-width:700px){.engagement-grid .engagement-art{height:190px;min-height:190px;flex-basis:190px}}
