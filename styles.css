@@ -108,7 +108,7 @@
   height:100%;
   object-fit:cover;
   object-position:center 43%;
-  opacity:.60;
+  opacity:1;
   filter:saturate(.86) contrast(1.08);
 }
 .hero-art-vignette{
@@ -156,7 +156,7 @@
     padding:0 20px 75px;
     justify-content:center;
   }
-  .hero-art-image>img{object-position:54% center;opacity:.60}
+  .hero-art-image>img{object-position:54% center;opacity:1}
   .hero-art-vignette{
     background:
       linear-gradient(0deg,#08090df5 0%,#08090d75 36%,#08090d55 72%,#08090dd9 100%),
@@ -225,11 +225,11 @@ img{max-width:100%}
 }
 .hero-copy{text-align:center}
 .hero-brand-lockup{justify-content:center;margin:0 auto 24px}
-.hero-brand-lockup img{width:92px;height:92px}
+.hero-brand-lockup img{width:92px;height:92px;opacity:.6}
 .hero-actions{justify-content:center}
 @media(max-width:760px){
   .hero-brand-lockup{margin-bottom:18px}
-  .hero-brand-lockup img{width:70px;height:70px}
+  .hero-brand-lockup img{width:70px;height:70px;opacity:.6}
 }
 
 
