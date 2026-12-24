@@ -8,7 +8,9 @@ const projects = [
 ["The Knight’s Spirit","AI Art & Design","A knight-themed visual from the studio’s fantasy artwork collection.","art-blue","assets/knights-spirit-sunset.png"],
 ["Creative Experiments","Creative Project","A space for visual ideas, playful concepts and works in progress.","art-red","assets/midair-ice-cream-mishap.png"],
 ["Creative Experiments","Creative Project","An experimental character concept exploring AI-generated form and visual design.","art-violet","assets/anim female robot.jpg"],
-["What to Eat","Creative Project","A playful visual concept exploring food, presentation and creative design.","art-red","assets/what to eat.webp"]
+["What to Eat","Creative Project","A playful visual concept exploring food, presentation and creative design.","art-red","assets/what to eat.webp"],
+["AI Visual Study","Creative Project","An additional visual experiment from the studio’s growing collection of AI-assisted artwork.","art-gold","assets/watermarked_img_18061436950301607753.webp"],
+["Kids of the Kingdoms","Story World","A look at the younger generation growing up across the kingdoms.","art-violet","assets/kids of the kingdoms.jpg"]
 ];
 const card = p => `<article class="work-card"><div class="work-art ${p[3]||''}">${p[4] ? `<img src="${p[4]}" alt="${p[0]} artwork" loading="lazy">` : `<span class="art-placeholder">K<span>✦</span>K</span>`}</div><div class="work-meta"><small>${p[1]}</small><h3>${p[0]}</h3><p>${p[2]}</p></div></article>`;
 document.querySelector("#selected-grid").innerHTML = projects.slice(0,6).map(card).join("");
