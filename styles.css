@@ -32,3 +32,56 @@
 .visual-collection h2 em{color:#d4ad65;font-style:normal}
 .visual-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:760px){.brand-logo{width:44px;height:44px}.art-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.visual-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-art-image{height:280px}}
+
+
+/* Base44 visual pass — cinematic, image-led homepage */
+.hero{
+  width:100%;max-width:none;min-height:min(760px,calc(100vh - 88px));
+  padding:0 max(32px,calc((100vw - 1320px)/2));
+  display:flex;align-items:center;justify-content:flex-start;isolation:isolate;
+  overflow:hidden;border-bottom:1px solid #b58e4d33;
+}
+.hero-art-image{position:absolute;inset:0;height:100%;width:100%;border:0;box-shadow:none;z-index:-1}
+.hero-art-image>img{object-position:center 43%;opacity:.72;filter:saturate(.82) contrast(1.08)}
+.hero-art-vignette{
+  background:linear-gradient(90deg,#07080be8 0%,#07080b9c 38%,#07080b35 75%,#07080b70 100%),
+  linear-gradient(0deg,#08090de8 0%,transparent 32%,#08090d35 100%);
+}
+.hero-copy{width:min(690px,65%);padding:0;position:relative;z-index:2;text-align:left}
+.hero h1{font-size:clamp(54px,7.2vw,96px);line-height:1.02;letter-spacing:-2px;text-shadow:0 5px 35px #000}
+.hero-lede{max-width:460px;color:#e0d7c6;text-shadow:0 2px 15px #000}
+.hero-actions{margin-top:35px}
+.hero-scroll{left:max(32px,calc((100vw - 1320px)/2));bottom:28px;color:#d0c4ad}
+.hero-art-image .dragon-caption{left:auto;right:max(32px,calc((100vw - 1320px)/2));bottom:30px;text-align:right;font-size:8px;letter-spacing:4px}
+.quick-stats{margin-top:0}
+.intro{padding-top:105px}
+.department-card.department-photo{min-height:360px;padding:30px 26px 32px}
+.department-card.department-photo:before{opacity:.68}
+.department-card.department-photo:hover:before{opacity:.95}
+.department-card h3{font-size:22px}
+.work-art{height:230px}
+.work-card{background:#0b0c10}
+.work-meta{padding:19px 20px 22px}
+.creator-image-art img{object-fit:contain;max-width:520px;margin:auto}
+.art-gallery img,.visual-grid img{height:210px}
+.site-header{border-bottom-color:#b58e4d38}
+.main-nav a{font-size:10px;letter-spacing:.25px}
+.button-gold{background:linear-gradient(110deg,#e0bf7a,#b1843e 58%,#d7b36c)}
+.section-kicker{color:#d0ad69}
+@media(max-width:1050px){
+  .hero{min-height:620px;padding-left:32px;padding-right:32px}
+  .hero-copy{width:min(650px,75%)}
+}
+@media(max-width:760px){
+  .hero{min-height:650px;padding:0 20px 75px;justify-content:center;text-align:center}
+  .hero-art-image>img{object-position:54% center;opacity:.58}
+  .hero-art-vignette{background:linear-gradient(0deg,#08090df2 0%,#08090d9c 52%,#08090d60 100%)}
+  .hero-copy{width:100%;text-align:center;margin-top:175px}
+  .hero h1{font-size:clamp(43px,11vw,60px);letter-spacing:-1px}
+  .hero-lede{margin-left:auto;margin-right:auto}
+  .hero-scroll{left:20px;bottom:23px}
+  .hero-art-image .dragon-caption{right:20px;bottom:25px;font-size:7px;letter-spacing:2px}
+  .department-card.department-photo{min-height:300px}
+  .work-art{height:175px}
+  .art-gallery img,.visual-grid img{height:155px}
+}
