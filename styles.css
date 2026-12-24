@@ -270,23 +270,25 @@ img{max-width:100%}
   display:none !important;
 }
 
-/* Let archive artwork define its own height so no black letterbox panels remain */
+/* Keep archive artwork windows consistent across every card */
 #selected-grid .work-art,
 #archive-grid .work-art{
+  position:relative;
+  width:100%;
   height:auto;
   min-height:0;
-  aspect-ratio:auto;
+  aspect-ratio:16 / 9;
+  overflow:hidden;
   background:transparent;
 }
 #selected-grid .work-art img,
 #archive-grid .work-art img{
-  position:static;
-  inset:auto;
+  position:absolute;
+  inset:0;
   display:block;
   width:100%;
-  height:auto;
-  aspect-ratio:auto;
-  object-fit:initial;
+  height:100%;
+  object-fit:contain;
   object-position:center;
   background:transparent;
 }
