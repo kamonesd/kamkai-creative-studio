@@ -225,11 +225,11 @@ img{max-width:100%}
 }
 .hero-copy{text-align:center}
 .hero-brand-lockup{justify-content:center;margin:0 auto 24px}
-.hero-brand-lockup img{width:92px;height:92px;opacity:.6}
+ .hero-brand-lockup img{width:92px;height:92px;opacity:1}
 .hero-actions{justify-content:center}
 @media(max-width:760px){
   .hero-brand-lockup{margin-bottom:18px}
-  .hero-brand-lockup img{width:70px;height:70px;opacity:.6}
+  .hero-brand-lockup img{width:70px;height:70px;opacity:1}
 }
 
 
