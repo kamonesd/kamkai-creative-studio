@@ -168,3 +168,17 @@
   .hero-scroll{left:20px;bottom:23px}
   .hero-art-image .dragon-caption{right:20px;bottom:25px;font-size:7px;letter-spacing:2px}
 }
+
+
+/* Image sizing pass: preserve full artwork in gallery and archive thumbnails */
+img{max-width:100%}
+.work-art{aspect-ratio:16/9;height:auto;min-height:0;background:#080a0e}
+.work-art img{width:100%;height:100%;object-fit:contain;object-position:center;background:#080a0e}
+.art-gallery figure,.visual-grid figure{display:flex;flex-direction:column;min-width:0}
+.art-gallery img,.visual-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center;background:#080a0e}
+.creator-image-art img{object-fit:contain;object-position:center}
+.department-card.department-photo:before{background-position:center;background-size:cover}
+@media(max-width:760px){
+ .work-art{aspect-ratio:16/10}
+ .art-gallery img,.visual-grid img{aspect-ratio:4/3;height:auto}
+}
