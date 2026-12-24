@@ -258,3 +258,14 @@ img{max-width:100%}
 #archive-grid .work-card:hover .work-art img{
   transform:none;
 }
+
+/* Remove decorative gold center marks from every artwork display */
+.work-art:before,
+.work-art:after,
+.art-gallery figure:before,
+.art-gallery figure:after,
+.visual-grid figure:before,
+.visual-grid figure:after{
+  content:none !important;
+  display:none !important;
+}
