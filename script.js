@@ -15,7 +15,8 @@ const projects = [
 ["Doughminators","Creative Project","A playful character concept from the studio’s creative experiments.","art-gold","assets/mini doghminators.jpg"]
 ];
 const card = p => `<article class="work-card"><div class="work-art ${p[3]||''}">${p[4] ? `<img src="${p[4]}" alt="${p[0]} artwork" loading="lazy">` : `<span class="art-placeholder">K<span>✦</span>K</span>`}</div><div class="work-meta"><small>${p[1]}</small><h3>${p[0]}</h3><p>${p[2]}</p></div></article>`;
-document.querySelector("#selected-grid").innerHTML = projects.slice(0,8).map(card).join("");
+const selectedProjects = [...projects.slice(0,7), projects.find(p => p[0] === "Kids of the Kingdoms")];
+document.querySelector("#selected-grid").innerHTML = selectedProjects.map(card).join("");
 let activeFilter="All work", shown=9;
 const grid=document.querySelector("#archive-grid"), search=document.querySelector("#search"), more=document.querySelector("#load-more");
 function render(){
