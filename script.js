@@ -1,6 +1,7 @@
 const projects = [
 ["Warriors of the Night","Story World","A fantasy world of guardians, kingdoms and characters.","art-blue","assets/Moonlit Knight Over a Gothic Kingdom.png"],
 ["Chronicles of the Baker’s Son","Story World","An ongoing fantasy saga with an expanding cast and mythology.","art-violet","assets/BAKERS SON v2.jpg"],
+["The Five Ninja Sisters","Story World","A storybook following five sister warriors, their bond and the adventures they face together.","art-violet","assets/5 ninja sisters.jpg"],
 ["Original Music & Songwriting","Music","Original songs, lyrics and musical ideas from the studio.","art-red","assets/breaking dragon.png"],
 ["AI Art Design","AI Art & Design","Original AI-assisted artwork and visual design from the studio.","art-gold","assets/Glassfigureine.webp"],
 ["Character & Cinematic Art","AI Art & Design","Original character imagery and cinematic visual experiments.","art-violet","assets/female-warrior-portrait.webp"],
