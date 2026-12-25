@@ -12,7 +12,21 @@ const projects = [
 ["Lilith & Baker’s Son","Story World","A character moment from the Chronicles of the Baker’s Son.","art-violet","assets/lilitt_bakerson.webp"],
 ["Doughminators","Creative Project","A playful character concept from the studio’s creative experiments.","art-gold","assets/mini doghminators.jpg"]
 ];
-const card = p => `<article class="work-card"><div class="work-art ${p[3]||''}">${p[4] ? `<img src="${p[4]}" alt="${p[0]} artwork" loading="lazy">` : `<span class="art-placeholder">K<span>✦</span>K</span>`}</div><div class="work-meta"><small>${p[1]}</small><h3>${p[0]}</h3><p>${p[2]}</p></div></article>`;
+const imageFocus = {
+  "Warriors of the Night":"50% 34%",
+  "Chronicles of the Baker’s Son":"50% 42%",
+  "Original Music & Songwriting":"50% 50%",
+  "AI Art Design":"50% 50%",
+  "Character & Cinematic Art":"50% 30%",
+  "The Knight’s Spirit":"50% 44%",
+  "Midair Ice Cream Mishap":"50% 50%",
+  "Experimental Character Study":"50% 30%",
+  "What to Eat":"50% 50%",
+  "Kids of the Kingdoms":"50% 35%",
+  "Lilith & Baker’s Son":"50% 30%",
+  "Doughminators":"50% 50%"
+};
+const card = p => `<article class="work-card"><div class="work-art ${p[3]||''}" style="--image-position:${imageFocus[p[0]]||'50% 50%'}">${p[4] ? `<img src="${p[4]}" alt="${p[0]} artwork" loading="lazy">` : `<span class="art-placeholder">K<span>✦</span>K</span>`}</div><div class="work-meta"><small>${p[1]}</small><h3>${p[0]}</h3><p>${p[2]}</p></div></article>`;
 document.querySelector("#selected-grid").innerHTML = projects.slice(0,6).map(card).join("");
 let activeFilter="All work", shown=9;
 const grid=document.querySelector("#archive-grid"), search=document.querySelector("#search"), more=document.querySelector("#load-more");
