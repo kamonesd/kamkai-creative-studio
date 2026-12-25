@@ -654,3 +654,51 @@ img{max-width:100%}
 #commission-details ~ * .visual-grid figure:hover img{
   transform:none !important;
 }
+
+
+/* Artwork framing correction — preserve full top-to-bottom composition in project cards */
+#selected-grid .work-art,
+#archive-grid .work-art{
+  height:240px !important;
+  min-height:240px !important;
+  aspect-ratio:auto !important;
+  overflow:hidden;
+  background:#080a0e;
+}
+#selected-grid .work-art img,
+#archive-grid .work-art img{
+  position:absolute;
+  inset:0;
+  width:100% !important;
+  height:100% !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+  padding:8px;
+  transform:none !important;
+}
+#selected-grid .work-card:hover .work-art img,
+#archive-grid .work-card:hover .work-art img{
+  transform:none !important;
+}
+.engagement-grid .engagement-art{
+  width:100% !important;
+  height:240px !important;
+  min-height:240px !important;
+  flex:0 0 240px !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+  padding:8px;
+  background:#080a0e;
+}
+@media(max-width:760px){
+  #selected-grid .work-art,
+  #archive-grid .work-art{
+    height:220px !important;
+    min-height:220px !important;
+  }
+  .engagement-grid .engagement-art{
+    height:220px !important;
+    min-height:220px !important;
+    flex-basis:220px !important;
+  }
+}
