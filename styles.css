@@ -539,3 +539,30 @@ img{max-width:100%}
 #selected-grid .work-card:hover .work-art img{
   filter:brightness(.78) saturate(.86) contrast(1.10);
 }
+
+
+/* Crop correction: keep complete artwork visible while retaining large cinematic frames */
+#selected-grid .work-art img,
+#archive-grid .work-art img{
+  object-fit:contain;
+  object-position:center;
+  transform:none !important;
+  background:#08090d;
+}
+#selected-grid .work-card:hover .work-art img,
+#archive-grid .work-card:hover .work-art img{
+  transform:none !important;
+}
+.engagement-grid .engagement-art,
+.art-gallery img,
+.visual-grid img{
+  object-fit:contain;
+  object-position:center;
+  background:#08090d;
+  transform:none !important;
+}
+.engagement-grid .engagement-card:hover .engagement-art,
+.art-gallery figure:hover img,
+.visual-grid figure:hover img{
+  transform:none !important;
+}
