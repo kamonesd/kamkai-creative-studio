@@ -372,3 +372,47 @@ img{max-width:100%}
   .hero{padding-left:40px}
   .hero-copy{width:60%}
 }
+
+
+/* Hero art direction: anchor the message in the lower-left quadrant */
+@media(min-width:761px){
+  .hero{
+    align-items:center;
+    justify-content:flex-start;
+    padding-left:max(48px,calc((100vw - 1320px)/2 + 24px));
+    padding-bottom:0;
+  }
+  .hero-copy{
+    width:min(650px,54%);
+    margin:0;
+    text-align:left;
+    transform:translateY(76px);
+  }
+  .hero-copy .eyebrow{text-align:left}
+  .hero h1{margin:18px 0}
+  .hero-lede{margin:0;max-width:470px}
+  .hero-actions{justify-content:flex-start;margin-top:28px}
+}
+@media(min-width:761px) and (max-width:1050px){
+  .hero{padding-left:40px}
+  .hero-copy{width:58%;transform:translateY(52px)}
+}
+@media(max-width:760px){
+  .hero{
+    justify-content:flex-start;
+    align-items:flex-end;
+    text-align:left;
+    padding:0 22px 112px;
+  }
+  .hero-copy{
+    width:min(100%,560px);
+    margin:0;
+    text-align:left;
+    transform:none;
+  }
+  .hero-copy .eyebrow{text-align:left}
+  .hero h1{margin:16px 0;font-size:clamp(40px,10vw,58px)}
+  .hero-lede{margin:0;max-width:440px}
+  .hero-actions{justify-content:flex-start;flex-wrap:wrap;margin-top:24px}
+  .hero-art-image>img{object-position:58% center}
+}
