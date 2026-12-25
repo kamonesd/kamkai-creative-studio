@@ -416,3 +416,101 @@ img{max-width:100%}
   .hero-actions{justify-content:flex-start;flex-wrap:wrap;margin-top:24px}
   .hero-art-image>img{object-position:58% center}
 }
+
+
+/* Studio-wide default: large, full-bleed artwork frames */
+#selected-grid .work-art,
+#archive-grid .work-art{
+  width:100%;
+  height:clamp(230px,22vw,290px);
+  min-height:0;
+  aspect-ratio:auto;
+  position:relative;
+  overflow:hidden;
+  background:#080a0e;
+}
+#selected-grid .work-art img,
+#archive-grid .work-art img{
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  padding:0;
+  background:transparent;
+  transform:scale(1);
+  transition:transform .55s ease;
+}
+#selected-grid .work-card:hover .work-art img,
+#archive-grid .work-card:hover .work-art img{
+  transform:scale(1.045);
+}
+
+/* The collaboration cards use the same generous full-image treatment */
+.engagement-grid .engagement-art{
+  width:calc(100% + 54px);
+  max-width:none;
+  height:clamp(250px,24vw,310px);
+  min-height:0;
+  flex:0 0 auto;
+  object-fit:cover;
+  object-position:center;
+  margin:-27px -27px 22px;
+}
+
+/* Gallery images fill consistent frames; captions remain outside the image */
+.art-gallery figure,
+.visual-grid figure{
+  min-width:0;
+  overflow:hidden;
+  background:#0b0d12;
+}
+.art-gallery img,
+.visual-grid img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  object-position:center;
+  padding:0;
+  background:#080a0e;
+  transition:transform .5s ease;
+}
+.art-gallery figure:hover img,
+.visual-grid figure:hover img{
+  transform:scale(1.045);
+}
+
+/* Department cards already use full-bleed background artwork; keep the image layer consistent */
+.department-card.department-photo:before{
+  background-size:cover;
+  background-position:center;
+}
+
+/* Keep the brand emblem intentionally contained rather than cropped */
+.brand-logo,
+.creator-image-art img,
+.commission-cta .cta-seal img,
+.access-mark img,
+.closing-seal img{
+  object-fit:contain;
+}
+
+@media(max-width:760px){
+  #selected-grid .work-art,
+  #archive-grid .work-art{
+    height:clamp(190px,48vw,245px);
+  }
+  .engagement-grid .engagement-art{
+    width:calc(100% + 36px);
+    height:230px;
+    margin:-18px -18px 20px;
+  }
+  .art-gallery img,
+  .visual-grid img{
+    aspect-ratio:4/3;
+  }
+}
