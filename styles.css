@@ -514,3 +514,28 @@ img{max-width:100%}
     aspect-ratio:4/3;
   }
 }
+
+
+/* Selected Work — match the dark, atmospheric Department-card art direction */
+#selected-grid .work-art{
+  isolation:isolate;
+  background:#08090d;
+}
+#selected-grid .work-art img{
+  filter:brightness(.70) saturate(.78) contrast(1.10);
+  transition:transform .55s ease,filter .45s ease;
+}
+#selected-grid .work-art:after{
+  content:"";
+  display:block;
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:
+    linear-gradient(0deg,#08090de0 0%,#08090d35 36%,#08090d10 72%,#08090d30 100%),
+    linear-gradient(90deg,#08090d28 0%,transparent 35%,transparent 70%,#08090d28 100%);
+}
+#selected-grid .work-card:hover .work-art img{
+  filter:brightness(.78) saturate(.86) contrast(1.10);
+}
