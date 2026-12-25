@@ -349,3 +349,26 @@ img{max-width:100%}
 .status-dot{width:7px;height:7px;border-radius:50%;background:#9eae83;box-shadow:0 0 12px #9eae8355}
 .status-divider{color:#786b55}
 .access .text-link{display:inline-flex;margin-top:8px}
+
+
+/* Hero composition refinement: give the dragon more room and move copy left */
+@media(min-width:761px){
+  .hero{
+    justify-content:flex-start;
+    text-align:left;
+    padding-left:max(48px,calc((100vw - 1320px)/2 + 24px));
+  }
+  .hero-copy{
+    width:min(680px,56%);
+    margin:0;
+    text-align:left;
+  }
+  .hero h1{margin-left:0;margin-right:0}
+  .hero-lede{margin-left:0;margin-right:0}
+  .hero-actions{justify-content:flex-start}
+  .hero-art-image>img{object-position:58% 43%}
+}
+@media(min-width:761px) and (max-width:1050px){
+  .hero{padding-left:40px}
+  .hero-copy{width:60%}
+}
