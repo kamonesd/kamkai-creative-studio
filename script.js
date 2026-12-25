@@ -3,7 +3,8 @@ const projects = [
 ["Chronicles of the Baker’s Son","Story World","An ongoing fantasy saga with an expanding cast and mythology.","art-violet","assets/BAKERS SON v2.jpg"],
 ["The Five Ninja Sisters","Story World","A storybook following five sister warriors, their bond and the adventures they face together.","art-violet","assets/5 ninja sisters.jpg"],
 ["Original Music & Songwriting","Music","Original songs, lyrics and musical ideas from the studio.","art-red","assets/breaking dragon.png"],
-["Medieval Diss Tracks with KingOfDiamonds","Music","A medieval-themed diss-track collaboration featuring KingOfDiamonds.","art-gold","assets/kingofdiamonds.png"],
+["Friends & Family Songs with TomorrowAgain","Music","Songs celebrating friendship, family, shared memories and the people who matter.","art-blue","assets/tomorrowagain.jpg"],
+["Diss Songs with KingOfDiamonds","Music","A collection of sharp, creative diss tracks made in collaboration with KingOfDiamonds.","art-gold","assets/kingofdiamonds.png"],
 ["AI Art Design","AI Art & Design","Original AI-assisted artwork and visual design from the studio.","art-gold","assets/Glassfigureine.webp"],
 ["Character & Cinematic Art","AI Art & Design","Original character imagery and cinematic visual experiments.","art-violet","assets/female-warrior-portrait.webp"],
 ["The Knight’s Spirit","AI Art & Design","A knight-themed visual from the studio’s fantasy artwork collection.","art-blue","assets/knights-spirit-sunset.png"],
@@ -14,7 +15,7 @@ const projects = [
 ["Doughminators","Creative Project","A playful character concept from the studio’s creative experiments.","art-gold","assets/mini doghminators.jpg"]
 ];
 const card = p => `<article class="work-card"><div class="work-art ${p[3]||''}">${p[4] ? `<img src="${p[4]}" alt="${p[0]} artwork" loading="lazy">` : `<span class="art-placeholder">K<span>✦</span>K</span>`}</div><div class="work-meta"><small>${p[1]}</small><h3>${p[0]}</h3><p>${p[2]}</p></div></article>`;
-document.querySelector("#selected-grid").innerHTML = projects.slice(0,6).map(card).join("");
+document.querySelector("#selected-grid").innerHTML = projects.slice(0,8).map(card).join("");
 let activeFilter="All work", shown=9;
 const grid=document.querySelector("#archive-grid"), search=document.querySelector("#search"), more=document.querySelector("#load-more");
 function render(){
