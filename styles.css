@@ -623,3 +623,34 @@ img{max-width:100%}
     transform:none !important;
   }
 }
+
+
+/* No cinematic zoom anywhere from Creative Collaborations onward */
+#commission-details img,
+#commission-details ~ * img,
+#commission-details .department-card.department-photo:before,
+#commission-details ~ * .department-card.department-photo:before,
+#commission-details .work-art img,
+#commission-details ~ * .work-art img,
+#commission-details .engagement-art,
+#commission-details ~ * .engagement-art,
+#commission-details .art-gallery img,
+#commission-details ~ * .art-gallery img,
+#commission-details .visual-grid img,
+#commission-details ~ * .visual-grid img{
+  transform:none !important;
+  transition:none !important;
+  will-change:auto !important;
+}
+#commission-details .department-card.department-photo:hover:before,
+#commission-details ~ * .department-card.department-photo:hover:before,
+#commission-details .work-card:hover img,
+#commission-details ~ * .work-card:hover img,
+#commission-details .engagement-card:hover img,
+#commission-details ~ * .engagement-card:hover img,
+#commission-details .art-gallery figure:hover img,
+#commission-details ~ * .art-gallery figure:hover img,
+#commission-details .visual-grid figure:hover img,
+#commission-details ~ * .visual-grid figure:hover img{
+  transform:none !important;
+}
