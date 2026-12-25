@@ -598,3 +598,28 @@ img{max-width:100%}
 @media (prefers-reduced-motion:reduce){
 #selected-grid .work-art img,#archive-grid .work-art img,.engagement-grid .engagement-art,.art-gallery img,.visual-grid img,.department-card.department-photo:before{transition:none!important}
 }
+
+/* Selected Work — balanced artwork scale; no hover push-in */
+#selected-grid .work-art{
+  aspect-ratio:16/9;
+  background:#08090d;
+}
+#selected-grid .work-art img{
+  position:absolute;
+  inset:7% !important;
+  width:86% !important;
+  height:86% !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  padding:0 !important;
+  transform:none !important;
+  transition:filter .45s ease !important;
+}
+#selected-grid .work-card:hover .work-art img{
+  transform:none !important;
+}
+@media (hover:hover) and (pointer:fine){
+  #selected-grid .work-card:hover .work-art img{
+    transform:none !important;
+  }
+}
