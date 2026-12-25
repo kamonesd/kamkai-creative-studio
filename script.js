@@ -7,7 +7,6 @@ const projects = [
 ["AI Art Design","AI Art & Design","Original AI-assisted artwork and visual design from the studio.","art-gold","assets/Glassfigureine.webp"],
 ["Character & Cinematic Art","AI Art & Design","Original character imagery and cinematic visual experiments.","art-violet","assets/female-warrior-portrait.webp"],
 ["The Knight’s Spirit","AI Art & Design","A knight-themed visual from the studio’s fantasy artwork collection.","art-blue","assets/knights-spirit-sunset.png"],
-["Midair Ice Cream Mishap","Creative Project","A playful visual moment captured in a midair creative experiment.","art-red","assets/midair-ice-cream-mishap.png"],
 ["Experimental Character Study","Creative Project","An experimental character concept exploring AI-generated form and visual design.","art-violet","assets/anim female robot.jpg"],
 ["What to Eat","Creative Project","A playful visual concept exploring food, presentation and creative design.","art-red","assets/what to eat.webp"],
 ["Kids of the Kingdoms","Story World","A look at the younger generation growing up across the kingdoms.","art-violet","assets/kids of the kingdoms.jpg"],
