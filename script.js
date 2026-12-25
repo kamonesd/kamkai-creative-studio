@@ -3,13 +3,11 @@ const projects = [
 ["Chronicles of the Baker’s Son","Story World","An ongoing fantasy saga with an expanding cast and mythology.","art-violet","assets/BAKERS SON v2.jpg"],
 ["Original Music & Songwriting","Music","Original songs, lyrics and musical ideas from the studio.","art-red","assets/breaking dragon.png"],
 ["AI Art Design","AI Art & Design","Original AI-assisted artwork and visual design from the studio.","art-gold","assets/Glassfigureine.webp"],
-["Kam K.AI Studio Identity","AI Art & Design","The dragon emblem and visual identity of the creative studio.","art-gold","assets/dragon opacity60.webp"],
 ["Character & Cinematic Art","AI Art & Design","Original character imagery and cinematic visual experiments.","art-violet","assets/female-warrior-portrait.webp"],
 ["The Knight’s Spirit","AI Art & Design","A knight-themed visual from the studio’s fantasy artwork collection.","art-blue","assets/knights-spirit-sunset.png"],
-["Creative Experiments","Creative Project","A space for visual ideas, playful concepts and works in progress.","art-red","assets/midair-ice-cream-mishap.png"],
-["Creative Experiments","Creative Project","An experimental character concept exploring AI-generated form and visual design.","art-violet","assets/anim female robot.jpg"],
+["Midair Ice Cream Mishap","Creative Project","A playful visual moment captured in a midair creative experiment.","art-red","assets/midair-ice-cream-mishap.png"],
+["Experimental Character Study","Creative Project","An experimental character concept exploring AI-generated form and visual design.","art-violet","assets/anim female robot.jpg"],
 ["What to Eat","Creative Project","A playful visual concept exploring food, presentation and creative design.","art-red","assets/what to eat.webp"],
-["AI Visual Study","Creative Project","An additional visual experiment from the studio’s growing collection of AI-assisted artwork.","art-gold","assets/watermarked_img_18061436950301607753.webp"],
 ["Kids of the Kingdoms","Story World","A look at the younger generation growing up across the kingdoms.","art-violet","assets/kids of the kingdoms.jpg"],
 ["Lilith & Baker’s Son","Story World","A character moment from the Chronicles of the Baker’s Son.","art-violet","assets/lilitt_bakerson.webp"],
 ["Doughminators","Creative Project","A playful character concept from the studio’s creative experiments.","art-gold","assets/mini doghminators.jpg"],
@@ -58,7 +56,7 @@ document.querySelector("#brief-form").addEventListener("submit",async e=>{
    note.textContent=copied?"Your brief has been copied. You can now paste it into a message. Nothing has been sent.":"Copy was blocked by the browser. Please select and copy your brief manually.";
  }
 });
-document.querySelector("#login-button").addEventListener("click",()=>document.querySelector("#login-note").textContent="Secure authentication has not been connected yet. This is a visual prototype, not a working account sign-in.");
-document.querySelector("#google-login").addEventListener("click",()=>document.querySelector("#login-note").textContent="Google sign-in will be connected during the secure authentication setup.");
-document.querySelector("#forgot").addEventListener("click",e=>{e.preventDefault();document.querySelector("#login-note").textContent="Password recovery will be connected with the authentication provider."});
-document.querySelector("#register").addEventListener("click",e=>{e.preventDefault();document.querySelector("#login-note").textContent="Account registration will be enabled when secure authentication is configured."});
+
+
+
+

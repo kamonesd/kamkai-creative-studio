@@ -329,3 +329,23 @@ img{max-width:100%}
 .engagement-grid .engagement-card>span,.engagement-grid .engagement-card h3,.engagement-grid .engagement-card p,.engagement-grid .engagement-card ul{width:100%;text-align:center}
 .engagement-grid .engagement-card ul{list-style-position:inside;padding:0}
 @media(max-width:700px){.engagement-grid .engagement-art{height:190px;min-height:190px;flex-basis:190px}}
+
+
+/* Rollout polish: one official dragon mark and consistent gallery treatment */
+.access-mark{overflow:hidden;padding:28px;background:transparent;box-shadow:none}
+.access-mark img{display:block;width:100%;height:100%;object-fit:contain}
+.closing-seal{border:0;background:transparent}
+.closing-seal img{display:block;width:100%;height:100%;object-fit:contain}
+.footer-brand .brand-logo{width:58px;height:58px;object-fit:contain}
+.hero-brand-lockup{display:none!important}
+.art-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+.art-gallery figure{min-width:0}
+.art-gallery img{aspect-ratio:4/3;object-fit:contain;padding:8px;background:#080a0e}
+.visual-grid figure{min-width:0}
+@media(max-width:760px){.art-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:430px){.art-gallery{grid-template-columns:1fr 1fr}.access-mark{width:150px;height:150px;padding:18px}}
+
+.access-status{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:25px 0 18px;color:#c9b78f;font-size:9px;letter-spacing:1.6px}
+.status-dot{width:7px;height:7px;border-radius:50%;background:#9eae83;box-shadow:0 0 12px #9eae8355}
+.status-divider{color:#786b55}
+.access .text-link{display:inline-flex;margin-top:8px}
