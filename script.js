@@ -56,7 +56,7 @@ document.querySelector("#brief-form").addEventListener("submit",async e=>{
    note.textContent=copied?"Your brief has been copied. You can now paste it into a message. Nothing has been sent.":"Copy was blocked by the browser. Please select and copy your brief manually.";
  }
 });
-document.querySelector("#login-button").addEventListener("click",()=>document.querySelector("#login-note").textContent="Secure authentication has not been connected yet. This is a visual prototype, not a working account sign-in.");
-document.querySelector("#google-login").addEventListener("click",()=>document.querySelector("#login-note").textContent="Google sign-in will be connected during the secure authentication setup.");
-document.querySelector("#forgot").addEventListener("click",e=>{e.preventDefault();document.querySelector("#login-note").textContent="Password recovery will be connected with the authentication provider."});
-document.querySelector("#register").addEventListener("click",e=>{e.preventDefault();document.querySelector("#login-note").textContent="Account registration will be enabled when secure authentication is configured."});
+
+
+
+
