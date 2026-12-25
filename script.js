@@ -10,8 +10,7 @@ const projects = [
 ["What to Eat","Creative Project","A playful visual concept exploring food, presentation and creative design.","art-red","assets/what to eat.webp"],
 ["Kids of the Kingdoms","Story World","A look at the younger generation growing up across the kingdoms.","art-violet","assets/kids of the kingdoms.jpg"],
 ["Lilith & Baker’s Son","Story World","A character moment from the Chronicles of the Baker’s Son.","art-violet","assets/lilitt_bakerson.webp"],
-["Doughminators","Creative Project","A playful character concept from the studio’s creative experiments.","art-gold","assets/mini doghminators.jpg"],
-["Missing Dad","Creative Project","A personal creative piece exploring the absence of a father.","art-violet","assets/missing dad.webp"]
+["Doughminators","Creative Project","A playful character concept from the studio’s creative experiments.","art-gold","assets/mini doghminators.jpg"]
 ];
 const card = p => `<article class="work-card"><div class="work-art ${p[3]||''}">${p[4] ? `<img src="${p[4]}" alt="${p[0]} artwork" loading="lazy">` : `<span class="art-placeholder">K<span>✦</span>K</span>`}</div><div class="work-meta"><small>${p[1]}</small><h3>${p[0]}</h3><p>${p[2]}</p></div></article>`;
 document.querySelector("#selected-grid").innerHTML = projects.slice(0,6).map(card).join("");
@@ -25,7 +24,8 @@ function render(){
 }
 document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");activeFilter=b.dataset.filter;shown=9;render()}));
 search.addEventListener("input",()=>{shown=projects.length;render()});
-more.addEventListener("click",()=>{shown+=6;render()});render();
+more.addEventListener("click",()=>{shown+=6;render()});
+render();
 const toggle=document.querySelector(".menu-toggle"), nav=document.querySelector(".main-nav");
 toggle.addEventListener("click",()=>{nav.classList.toggle("open");toggle.setAttribute("aria-expanded",nav.classList.contains("open"))});
 nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-label","Open navigation")}));
@@ -56,7 +56,3 @@ document.querySelector("#brief-form").addEventListener("submit",async e=>{
    note.textContent=copied?"Your brief has been copied. You can now paste it into a message. Nothing has been sent.":"Copy was blocked by the browser. Please select and copy your brief manually.";
  }
 });
-
-
-
-
