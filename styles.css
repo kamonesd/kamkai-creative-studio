@@ -514,3 +514,191 @@ img{max-width:100%}
     aspect-ratio:4/3;
   }
 }
+
+
+/* Selected Work — match the dark, atmospheric Department-card art direction */
+#selected-grid .work-art{
+  isolation:isolate;
+  background:#08090d;
+}
+#selected-grid .work-art img{
+  filter:brightness(.70) saturate(.78) contrast(1.10);
+  transition:transform .55s ease,filter .45s ease;
+}
+#selected-grid .work-art:after{
+  content:"";
+  display:block;
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:
+    linear-gradient(0deg,#08090de0 0%,#08090d35 36%,#08090d10 72%,#08090d30 100%),
+    linear-gradient(90deg,#08090d28 0%,transparent 35%,transparent 70%,#08090d28 100%);
+}
+#selected-grid .work-card:hover .work-art img{
+  filter:brightness(.78) saturate(.86) contrast(1.10);
+}
+
+
+/* Crop correction: keep complete artwork visible while retaining large cinematic frames */
+#selected-grid .work-art img,
+#archive-grid .work-art img{
+  object-fit:contain;
+  object-position:center;
+  transform:none !important;
+  background:#08090d;
+}
+#selected-grid .work-card:hover .work-art img,
+#archive-grid .work-card:hover .work-art img{
+  transform:none !important;
+}
+.engagement-grid .engagement-art,
+.art-gallery img,
+.visual-grid img{
+  object-fit:contain;
+  object-position:center;
+  background:#08090d;
+  transform:none !important;
+}
+.engagement-grid .engagement-card:hover .engagement-art,
+.art-gallery figure:hover img,
+.visual-grid figure:hover img{
+  transform:none !important;
+}
+
+/* FINAL IMAGE PRESENTATION SYSTEM — unified framing and responsive cinematic motion */
+#selected-grid .work-art,#archive-grid .work-art,.engagement-grid .engagement-card,.art-gallery figure,.visual-grid figure{overflow:hidden}
+#selected-grid .work-art,#archive-grid .work-art{width:100%;height:auto;min-height:0;aspect-ratio:16/10;background:#08090d}
+#selected-grid .work-art img,#archive-grid .work-art img{width:100%;height:100%;object-fit:contain!important;object-position:center!important;padding:0;transform:scale(1)!important;transition:transform .72s cubic-bezier(.2,.65,.25,1),filter .55s ease!important;will-change:transform}
+.engagement-grid .engagement-art{display:block;width:calc(100% + 54px);height:clamp(230px,24vw,310px);min-height:0;flex:0 0 auto;margin:-27px -27px 22px;object-fit:contain!important;object-position:center!important;padding:0;transform:scale(1)!important;transition:transform .72s cubic-bezier(.2,.65,.25,1)!important}
+.art-gallery figure,.visual-grid figure{position:relative;background:#08090d}
+.art-gallery img,.visual-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain!important;object-position:center!important;padding:0!important;transform:scale(1)!important;transition:transform .72s cubic-bezier(.2,.65,.25,1)!important;will-change:transform}
+.art-gallery figure:nth-child(1) img{object-position:50% 34%!important}
+.art-gallery figure:nth-child(2) img{object-position:50% 38%!important}
+.art-gallery figure:nth-child(3) img{object-position:50% 48%!important}
+.art-gallery figure:nth-child(4) img{object-position:50% 42%!important}
+.art-gallery figure:nth-child(5) img{object-position:50% 50%!important}
+.art-gallery figure:nth-child(6) img{object-position:50% 30%!important}
+.visual-grid figure:nth-child(1) img{object-position:58% 43%!important}
+.visual-grid figure:nth-child(2) img{object-position:50% 40%!important}
+.visual-grid figure:nth-child(3) img{object-position:50% 44%!important}
+.visual-grid figure:nth-child(4) img{object-position:50% 42%!important}
+.visual-grid figure:nth-child(5) img{object-position:50% 50%!important}
+@media (hover:hover) and (pointer:fine){
+#selected-grid .work-card:hover .work-art img,#archive-grid .work-card:hover .work-art img,.engagement-grid .engagement-card:hover .engagement-art,.art-gallery figure:hover img,.visual-grid figure:hover img{transform:scale(1.035)!important}
+.department-card.department-photo:before{transition:transform .75s cubic-bezier(.2,.65,.25,1),opacity .5s ease}
+.department-card.department-photo:hover:before{transform:scale(1.055)}
+}
+@media (hover:none),(max-width:760px){
+#selected-grid .work-art,#archive-grid .work-art{aspect-ratio:4/3}
+#selected-grid .work-art img,#archive-grid .work-art img,.engagement-grid .engagement-art,.art-gallery img,.visual-grid img{transform:none!important;transition:none!important;will-change:auto}
+.engagement-grid .engagement-art{width:calc(100% + 36px);height:clamp(205px,58vw,250px);margin:-18px -18px 20px}
+}
+@media (prefers-reduced-motion:reduce){
+#selected-grid .work-art img,#archive-grid .work-art img,.engagement-grid .engagement-art,.art-gallery img,.visual-grid img,.department-card.department-photo:before{transition:none!important}
+}
+
+/* Selected Work — balanced artwork scale; no hover push-in */
+#selected-grid .work-art{
+  aspect-ratio:16/9;
+  background:#08090d;
+}
+#selected-grid .work-art img{
+  position:absolute;
+  inset:7% !important;
+  width:86% !important;
+  height:86% !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  padding:0 !important;
+  transform:none !important;
+  transition:filter .45s ease !important;
+}
+#selected-grid .work-card:hover .work-art img{
+  transform:none !important;
+}
+@media (hover:hover) and (pointer:fine){
+  #selected-grid .work-card:hover .work-art img{
+    transform:none !important;
+  }
+}
+
+
+/* No cinematic zoom anywhere from Creative Collaborations onward */
+#commission-details img,
+#commission-details ~ * img,
+#commission-details .department-card.department-photo:before,
+#commission-details ~ * .department-card.department-photo:before,
+#commission-details .work-art img,
+#commission-details ~ * .work-art img,
+#commission-details .engagement-art,
+#commission-details ~ * .engagement-art,
+#commission-details .art-gallery img,
+#commission-details ~ * .art-gallery img,
+#commission-details .visual-grid img,
+#commission-details ~ * .visual-grid img{
+  transform:none !important;
+  transition:none !important;
+  will-change:auto !important;
+}
+#commission-details .department-card.department-photo:hover:before,
+#commission-details ~ * .department-card.department-photo:hover:before,
+#commission-details .work-card:hover img,
+#commission-details ~ * .work-card:hover img,
+#commission-details .engagement-card:hover img,
+#commission-details ~ * .engagement-card:hover img,
+#commission-details .art-gallery figure:hover img,
+#commission-details ~ * .art-gallery figure:hover img,
+#commission-details .visual-grid figure:hover img,
+#commission-details ~ * .visual-grid figure:hover img{
+  transform:none !important;
+}
+
+
+/* Artwork framing correction — preserve full top-to-bottom composition in project cards */
+#selected-grid .work-art,
+#archive-grid .work-art{
+  height:240px !important;
+  min-height:240px !important;
+  aspect-ratio:auto !important;
+  overflow:hidden;
+  background:#080a0e;
+}
+#selected-grid .work-art img,
+#archive-grid .work-art img{
+  position:absolute;
+  inset:0;
+  width:100% !important;
+  height:100% !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+  padding:8px;
+  transform:none !important;
+}
+#selected-grid .work-card:hover .work-art img,
+#archive-grid .work-card:hover .work-art img{
+  transform:none !important;
+}
+.engagement-grid .engagement-art{
+  width:100% !important;
+  height:240px !important;
+  min-height:240px !important;
+  flex:0 0 240px !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+  padding:8px;
+  background:#080a0e;
+}
+@media(max-width:760px){
+  #selected-grid .work-art,
+  #archive-grid .work-art{
+    height:220px !important;
+    min-height:220px !important;
+  }
+  .engagement-grid .engagement-art{
+    height:220px !important;
+    min-height:220px !important;
+    flex-basis:220px !important;
+  }
+}
